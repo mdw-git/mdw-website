@@ -1,3 +1,0 @@
-User-agent: *
-Disallow:
-Sitemap: https://mdw-website.other-reversal302.workers.dev/sitemap.xml
